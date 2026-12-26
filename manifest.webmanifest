@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "HUNTER PROTOCOL \u2013 HYBRID ATHLETE RPG",
+  "short_name": "HUNTER PROTOCOL",
+  "description": "Hybrid athlete training, personal habits and Deen tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b16",
+  "theme_color": "#080d1b",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
