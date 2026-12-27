@@ -1,5 +1,4 @@
-
-const CACHE = 'hunter-protocol-pwa-v1-v2-skill-tree';
+const CACHE = 'hunter-protocol-pwa-v4-adaptive-hybrid';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', event => {
